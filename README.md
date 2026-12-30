@@ -1,4 +1,5 @@
-# NotchKit
+   **NotchKit**
+*The little thing makes everything.*
 
 **Where technology fades, and creativity begins.**
 
@@ -7,7 +8,6 @@ NotchKit is a Windows-focused tablet drawing companion from **Ghost Interactive*
 ## The Inside
 
  <img width="360" alt="NotchKit" src="https://github.com/user-attachments/assets/46743cd0-4516-49fa-8e0b-b1c8ddb530a7" />
-## Project
 
 - **Developer:** Ghost Interactive
 - **Publisher:** Ghost Studios
