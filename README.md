@@ -1,4 +1,4 @@
-   **NotchKit**
+   ## NotchKit
 *The little thing makes everything.*
 
 **Where technology fades, and creativity begins.**
