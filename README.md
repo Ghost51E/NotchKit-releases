@@ -8,8 +8,6 @@ NotchKit is a Windows-focused tablet drawing companion from **Ghost Interactive*
 
 [**▶ Watch the NotchKit Launch Film**](https://github.com/Ghost51E/NotchKit/blob/main/Videos/NotchKit-Launch-Film.mp4)
 
-*Version showcased: 0.2.26 · 4:56 · 1920×1080 · 60 FPS*
-
 ## Project
 
 - **Developer:** Ghost Interactive
