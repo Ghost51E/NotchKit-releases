@@ -11,9 +11,6 @@ NotchKit is a Windows-focused tablet drawing companion from **Ghost Interactive*
   <p>
     <img src="https://github.com/user-attachments/assets/46743cd0-4516-49fa-8e0b-b1c8ddb530a7" height="176" alt="NotchKit" />
     &nbsp;&nbsp;
-    <img src="https://raw.githubusercontent.com/Ghost51E/NotchKit-releases/main/assets/ghost-interactive.webp" height="88" alt="Ghost Interactive" />
-    &nbsp;&nbsp;
-   
   </p>
 </div>
 
